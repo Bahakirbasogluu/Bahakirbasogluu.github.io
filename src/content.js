@@ -4,7 +4,7 @@ const GH = "https://github.com/Bahakirbasogluu/";
 export const NOW = [
   "News-watch agent live since August 2026",
   "Third semester of Sektör Kampüste",
-  "ISMSIT 2026 paper accepted",
+  "ISMSIT 2026 paper published on IEEE Xplore",
   "DocGen under review at Neural Computing and Applications",
 ];
 
