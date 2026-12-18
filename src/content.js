@@ -138,7 +138,9 @@ export const FACTS = [
   {
     title: "Certifications",
     rows: [
-      ["Microsoft Certified: Azure AI Engineer Associate", "Microsoft · October 2025"],
+      ["Microsoft Certified: Agentic AI Business Solutions Architect Expert", "Microsoft · December 2026"],
+      ["Microsoft Certified: Azure AI Apps and Agents Developer Associate", "Microsoft · December 2026"],
+      ["GitHub Copilot", "GitHub certification, issued by Microsoft · December 2026"],
       ["Sektör Kampüste certificate", "Ministry of Industry and Technology · September 2025"],
     ],
   },
