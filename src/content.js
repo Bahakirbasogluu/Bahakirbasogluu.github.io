@@ -138,6 +138,7 @@ export const FACTS = [
   {
     title: "Certifications",
     rows: [
+      ["Frontier Transformation Engineer", "Microsoft badge, issued through Credly · December 2026", "https://www.credly.com/badges/56be0e3f-e652-4682-aea2-e70057b5e70a/public_url"],
       ["Microsoft Certified: Agentic AI Business Solutions Architect Expert", "Microsoft · December 2026"],
       ["Microsoft Certified: Azure AI Apps and Agents Developer Associate", "Microsoft · December 2026"],
       ["GitHub Copilot", "GitHub certification, issued by Microsoft · December 2026"],
